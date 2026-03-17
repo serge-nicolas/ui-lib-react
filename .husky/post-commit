@@ -1,0 +1,6 @@
+echo "*** running post commit ***"
+echo '{ "version" : "'$(git rev-parse --short HEAD): [ $(date +%Y-%m-%d) ]'" }' > VERSION.json
+git add .
+HUSKY=0 git commit --amend --no-edit --no-verify
+HUSKY_SKIP_HOOKS=1 pnpm bump-version
+surge ./.storybook-static --domain pwrui-react.surge.sh

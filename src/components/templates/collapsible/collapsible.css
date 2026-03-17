@@ -1,0 +1,5 @@
+.collapsible {
+    > * {
+        @apply p-1;
+    }
+}

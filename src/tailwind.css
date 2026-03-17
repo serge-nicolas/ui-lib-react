@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@utility no-scrollbar {
+    @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+
+@utility compact {
+    @apply px-1 py-0.5 gap-1;
+}
+@utility normal {
+    @apply px-2 py-1 gap-2;
+}
+@utility large {
+    @apply px-4 py-2 gap-4;
+}
+
+@utility buttonpressed {
+    @apply bg-gray-200;
+}
+
+@utility error {
+    @apply text-red-500;
+}

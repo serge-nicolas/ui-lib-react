@@ -1,0 +1,2 @@
+echo "*** check message detect version bumping ***"
+./node_modules/.bin/commitlint --edit $1

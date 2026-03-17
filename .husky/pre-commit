@@ -1,0 +1,3 @@
+echo "==== running pre commit ===="
+git add -A
+pnpm build-storybook
